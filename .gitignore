@@ -1,0 +1,18 @@
+﻿# Node
+node_modules/
+app/node_modules/
+
+# Build outputs
+app/dist/
+dist/
+
+# Vercel
+.vercel/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Misc
+.DS_Store
